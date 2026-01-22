@@ -1,0 +1,23 @@
+{
+  "name": "exercicio_less",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/gabedossa/exercicio_less#readme",
+  "bugs": {
+    "url": "https://github.com/gabedossa/exercicio_less/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabedossa/exercicio_less.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "less": "^4.5.1"
+  }
+}
